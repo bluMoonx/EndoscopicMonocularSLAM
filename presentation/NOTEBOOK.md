@@ -1,4 +1,4 @@
-# Argus: A 3D Domain-Adapted Monocular Depth and Odometry Pipeline for Blind-Spot Quantification in Colonoscopy
+# Argus: Domain-Adapted Monocular Depth and Odometry for Blind-Spot Quantification in Colonoscopy
 
 **GSDSEF Digital Notebook — working copy.** The live editable version is a Claude doc; the final
 deliverable is a PDF exported from it (zFairs upload due Feb 26, 2027). This file mirrors the draft
